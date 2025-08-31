@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habiba Nashat</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <span>🚀</span>
+                    <span data-en="TechVision" data-ar="حبيبه">Habiba </span>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-en="About" data-ar="عنا">About</a></li>
+                    <li><a href="#services" class="nav-link" data-en="Services" data-ar="خدماتنا">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link" data-en="Portfolio" data-ar="أعمالنا">Portfolio</a></li>
+                    <li><a href="#process" class="nav-link" data-en="Process" data-ar="العملية">Process</a></li>
+                    <li><a href="#faq" class="nav-link" data-en="FAQ" data-ar="الأسئلة">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                    <li>
+                        <button class="language-toggle" onclick="toggleLanguage()">
+                            <span data-en="العربية" data-ar="English">العربية</span>
+                        </button>
+                    </li>
+                </ul>
+                
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-en="Transforming Ideas Into Digital Reality" data-ar="نحول الأفكار إلى واقع رقمي">
+                    Transforming Ideas Into Digital Reality
+                </h1>
+                <p data-en="We create innovative digital solutions that drive business growth and deliver exceptional user experiences." data-ar="نبتكر حلولاً رقمية تدفع نمو الأعمال وتقدم تجارب مستخدم استثنائية.">
+                    We create innovative digital solutions that drive business growth and deliver exceptional user experiences.
+                </p>
+                <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+                    <a href="#contact" class="btn btn-primary" data-en="Get Started" data-ar="ابدأ الآن">Get Started</a>
+                    <a href="#portfolio" class="btn btn-secondary" data-en="View Our Work" data-ar="شاهد أعمالنا">View Our Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2 data-en="About TechVision" data-ar="عن تك فيجن">About TechVision</h2>
+                <p data-en="We are a team of passionate professionals dedicated to delivering excellence in every project." data-ar="نحن فريق من المهنيين المتحمسين المكرسين لتقديم التميز في كل مشروع.">
+                    We are a team of passionate professionals dedicated to delivering excellence in every project.
+                </p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card fade-in">
+                    <div class="about-icon">🎯</div>
+                    <h3 data-en="Our Mission" data-ar="مهمتنا">Our Mission</h3>
+                    <p data-en="To empower businesses with cutting-edge technology solutions that drive growth and innovation." data-ar="تمكين الشركات بحلول تقنية متطورة تدفع النمو والابتكار.">
+                        To empower businesses with cutting-edge technology solutions that drive growth and innovation.
+                    </p>
+                </div>
+                
+                <div class="about-card fade-in">
+                    <div class="about-icon">👁️</div>
+                    <h3 data-en="Our Vision" data-ar="رؤيتنا">Our Vision</h3>
+                    <p data-en="To become the leading digital transformation partner for businesses worldwide." data-ar="أن نصبح الشريك الرائد في التحول الرقمي للشركات حول العالم.">
+                        To become the leading digital transformation partner for businesses worldwide.
+                    </p>
+                </div>
+                
+                <div class="about-card fade-in">
+                    <div class="about-icon">⭐</div>
+                    <h3 data-en="Our Values" data-ar="قيمنا">Our Values</h3>
+                    <p data-en="Excellence, integrity, innovation, and customer satisfaction are at the core of everything we do." data-ar="التميز والنزاهة والابتكار ورضا العملاء في صميم كل ما نقوم به.">
+                        Excellence, integrity, innovation, and customer satisfaction are at the core of everything we do.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2 data-en="Our Services" data-ar="خدماتنا">Our Services</h2>
+                <p data-en="Comprehensive digital solutions tailored to your business needs." data-ar="حلول رقمية شاملة مصممة خصيصاً لاحتياجات عملك.">
+                    Comprehensive digital solutions tailored to your business needs.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">💻</div>
+                    <h3 data-en="Web Development" data-ar="تطوير المواقع">Web Development</h3>
+                    <p data-en="Custom websites and web applications built with modern technologies and best practices." data-ar="مواقع وتطبيقات ويب مخصصة مبنية بأحدث التقنيات وأفضل الممارسات.">
+                        Custom websites and web applications built with modern technologies and best practices.
+                    </p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">📱</div>
+                    <h3 data-en="Mobile Development" data-ar="تطوير التطبيقات">Mobile Development</h3>
+                    <p data-en="Native and cross-platform mobile applications that deliver outstanding user experiences." data-ar="تطبيقات محمولة أصلية ومتعددة المنصات تقدم تجارب مستخدم متميزة.">
+                        Native and cross-platform mobile applications that deliver outstanding user experiences.
+                    </p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">🎨</div>
+                    <h3 data-en="UI/UX Design" data-ar="تصميم واجهات المستخدم">UI/UX Design</h3>
+                    <p data-en="Beautiful, intuitive designs that enhance user engagement and drive conversions." data-ar="تصاميم جميلة وبديهية تعزز تفاعل المستخدم وتزيد التحويلات.">
+                        Beautiful, intuitive designs that enhance user engagement and drive conversions.
+                    </p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">☁️</div>
+                    <h3 data-en="Cloud Solutions" data-ar="الحلول السحابية">Cloud Solutions</h3>
+                    <p data-en="Scalable cloud infrastructure and services to support your growing business needs." data-ar="بنية تحتية سحابية قابلة للتوسع وخدمات لدعم احتياجات عملك المتنامية.">
+                        Scalable cloud infrastructure and services to support your growing business needs.
+                    </p>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">🔒</div>
+                    <h3 data-en="Cybersecurity" data-ar="الأمن السيبراني">Cybersecurity</h3>
+                    <p data-en="Comprehensive security solutions to protect your digital assets and customer data." data-ar="حلول أمنية شاملة لحماية أصولك الرقمية وبيانات عملائك.">
+                        Comprehensive security solutions to protect your digital assets and customer data.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2 data-en="Our Portfolio" data-ar="أعمالنا">Our Portfolio</h2>
+                <p data-en="Showcasing our latest projects and successful digital transformations." data-ar="عرض أحدث مشاريعنا والتحولات الرقمية الناجحة.">
+                    Showcasing our latest projects and successful digital transformations.
+                </p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item fade-in" onclick="openPortfolioModal('E-commerce Platform')">
+                    <img src="https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=800" alt="E-commerce Platform" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <h3 data-en="E-commerce Platform" data-ar="منصة التجارة الإلكترونية">E-commerce Platform</h3>
+                            <p data-en="Modern online shopping experience" data-ar="تجربة تسوق حديثة عبر الإنترنت">Modern online shopping experience</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" onclick="openPortfolioModal('Corporate Website')">
+                    <img src="https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Corporate Website" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <h3 data-en="Corporate Website" data-ar="موقع الشركة">Corporate Website</h3>
+                            <p data-en="Professional business presence" data-ar="حضور مهني للأعمال">Professional business presence</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" onclick="openPortfolioModal('Mobile Banking App')">
+                    <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mobile Banking App" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <h3 data-en="Mobile Banking App" data-ar="تطبيق البنك المحمول">Mobile Banking App</h3>
+                            <p data-en="Secure financial transactions" data-ar="معاملات مالية آمنة">Secure financial transactions</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item fade-in" onclick="openPortfolioModal('Healthcare Dashboard')">
+                    <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Healthcare Dashboard" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-content">
+                            <h3 data-en="Healthcare Dashboard" data-ar="لوحة الرعاية الصحية">Healthcare Dashboard</h3>
+                            <p data-en="Patient management system" data-ar="نظام إدارة المرضى">Patient management system</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2 data-en="Our Process" data-ar="عمليتنا">Our Process</h2>
+                <p data-en="A proven methodology that ensures project success from concept to deployment." data-ar="منهجية مجربة تضمن نجاح المشروع من الفكرة إلى التنفيذ.">
+                    A proven methodology that ensures project success from concept to deployment.
+                </p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step fade-in">
+                    <div class="process-number">1</div>
+                    <h3 data-en="Discovery" data-ar="الاستكشاف">Discovery</h3>
+                    <p data-en="Understanding your business goals and project requirements." data-ar="فهم أهداف عملك ومتطلبات المشروع.">
+                        Understanding your business goals and project requirements.
+                    </p>
+                </div>
+                
+                <div class="process-step fade-in">
+                    <div class="process-number">2</div>
+                    <h3 data-en="Planning" data-ar="التخطيط">Planning</h3>
+                    <p data-en="Creating detailed project roadmap and technical specifications." data-ar="إنشاء خارطة طريق مفصلة للمشروع والمواصفات التقنية.">
+                        Creating detailed project roadmap and technical specifications.
+                    </p>
+                </div>
+                
+                <div class="process-step fade-in">
+                    <div class="process-number">3</div>
+                    <h3 data-en="Design" data-ar="التصميم">Design</h3>
+                    <p data-en="Crafting beautiful and functional user interfaces and experiences." data-ar="صناعة واجهات وتجارب مستخدم جميلة وعملية.">
+                        Crafting beautiful and functional user interfaces and experiences.
+                    </p>
+                </div>
+                
+                <div class="process-step fade-in">
+                    <div class="process-number">4</div>
+                    <h3 data-en="Development" data-ar="التطوير">Development</h3>
+                    <p data-en="Building robust and scalable solutions using modern technologies." data-ar="بناء حلول قوية وقابلة للتوسع باستخدام التقنيات الحديثة.">
+                        Building robust and scalable solutions using modern technologies.
+                    </p>
+                </div>
+                
+                <div class="process-step fade-in">
+                    <div class="process-number">5</div>
+                    <h3 data-en="Testing" data-ar="الاختبار">Testing</h3>
+                    <p data-en="Comprehensive quality assurance and performance optimization." data-ar="ضمان جودة شامل وتحسين الأداء.">
+                        Comprehensive quality assurance and performance optimization.
+                    </p>
+                </div>
+                
+                <div class="process-step fade-in">
+                    <div class="process-number">6</div>
+                    <h3 data-en="Launch" data-ar="الإطلاق">Launch</h3>
+                    <p data-en="Deploying your solution and providing ongoing support." data-ar="نشر حلولك وتقديم الدعم المستمر.">
+                        Deploying your solution and providing ongoing support.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section faq">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2 data-en="Frequently Asked Questions" data-ar="الأسئلة الشائعة">Frequently Asked Questions</h2>
+                <p data-en="Find answers to common questions about our services and process." data-ar="اعثر على إجابات للأسئلة الشائعة حول خدماتنا وعمليتنا.">
+                    Find answers to common questions about our services and process.
+                </p>
+            </div>
+            
+            <div class="faq-list fade-in">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-en="What technologies do you specialize in?" data-ar="ما هي التقنيات التي تتخصصون فيها؟">What technologies do you specialize in?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-en="We specialize in React, Node.js, Python, cloud platforms (AWS, Azure), and modern database technologies. Our team stays updated with the latest industry trends." data-ar="نحن متخصصون في React و Node.js و Python ومنصات السحابة (AWS، Azure) وتقنيات قواعد البيانات الحديثة. فريقنا يبقى محدثاً بأحدث اتجاهات الصناعة.">
+                            We specialize in React, Node.js, Python, cloud platforms (AWS, Azure), and modern database technologies. Our team stays updated with the latest industry trends.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-en="How long does a typical project take?" data-ar="كم يستغرق المشروع العادي؟">How long does a typical project take?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-en="Project timelines vary based on complexity. Simple websites take 2-4 weeks, while complex applications can take 3-6 months. We provide detailed timelines during planning." data-ar="تختلف جداول المشاريع حسب التعقيد. المواقع البسيطة تستغرق 2-4 أسابيع، بينما التطبيقات المعقدة قد تستغرق 3-6 أشهر. نقدم جداول زمنية مفصلة أثناء التخطيط.">
+                            Project timelines vary based on complexity. Simple websites take 2-4 weeks, while complex applications can take 3-6 months. We provide detailed timelines during planning.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-en="Do you provide ongoing support?" data-ar="هل تقدمون دعماً مستمراً؟">Do you provide ongoing support?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-en="Yes, we offer comprehensive support packages including maintenance, updates, security monitoring, and technical assistance to ensure your solution continues to perform optimally." data-ar="نعم، نقدم حزم دعم شاملة تشمل الصيانة والتحديثات ومراقبة الأمان والمساعدة التقنية لضمان استمرار أداء حلولك بشكل مثالي.">
+                            Yes, we offer comprehensive support packages including maintenance, updates, security monitoring, and technical assistance to ensure your solution continues to perform optimally.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span data-en="What is your pricing model?" data-ar="ما هو نموذج التسعير لديكم؟">What is your pricing model?</span>
+                        <span class="faq-icon">▼</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-en="We offer flexible pricing models including fixed-price projects, hourly rates, and retainer agreements. Pricing depends on project scope, complexity, and timeline." data-ar="نقدم نماذج تسعير مرنة تشمل المشاريع ذات السعر الثابت والأسعار بالساعة واتفاقيات الاحتفاظ. يعتمد التسعير على نطاق المشروع وتعقيده والجدول الزمني.">
+                            We offer flexible pricing models including fixed-price projects, hourly rates, and retainer agreements. Pricing depends on project scope, complexity, and timeline.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2 data-en="Get In Touch" data-ar="تواصل معنا">Get In Touch</h2>
+                <p data-en="Ready to start your project? Let's discuss how we can help you achieve your goals." data-ar="مستعد لبدء مشروعك؟ دعنا نناقش كيف يمكننا مساعدتك في تحقيق أهدافك.">
+                    Ready to start your project? Let's discuss how we can help you achieve your goals.
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info fade-in">
+                    <h3 data-en="Contact Information" data-ar="معلومات الاتصال">Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <strong data-en="Email" data-ar="البريد الإلكتروني">Email</strong>
+                            <p>habebanashat@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <strong data-en="Phone" data-ar="الهاتف">Phone</strong>
+                            <p>+01098203270</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item" onclick="openWhatsApp()">
+                        <div class="contact-icon">💬</div>
+                        <div>
+                            <strong data-en="WhatsApp" data-ar="واتساب">WhatsApp</strong>
+                            <p data-en="Chat with us instantly" data-ar="تحدث معنا فوراً">Chat with us instantly</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <strong data-en="Address" data-ar="العنوان">Address</strong>
+                            <p data-en="Egypt  ,  " data-ar="مصر    ">Egypt</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form fade-in" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <label class="form-label" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+                        <input type="text" class="form-input" required data-en-placeholder="Enter your full name" data-ar-placeholder="أدخل اسمك الكامل" placeholder="Enter your full name">
+                    </div>
+                    
+                  
+                    
+                    <div class="form-group">
+                        <label class="form-label" data-en="Company" data-ar="الشركة">Company</label>
+                        <input type="text" class="form-input" data-en-placeholder="Your company name" data-ar-placeholder="اسم شركتك" placeholder="Your company name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" data-en="Project Details" data-ar="تفاصيل المشروع">Project Details</label>
+                        <textarea class="form-textarea" required data-en-placeholder="Tell us about your project..." data-ar-placeholder="أخبرنا عن مشروعك..." placeholder="Tell us about your project..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">
+                        <span class="submit-text" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                        <span class="loading hidden">
+                            <span class="loading"></span>
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo" data-en="TechVision" data-ar="حبيبه نشات ">Habiba</div>
+                <div class="footer-links">
+                    <a href="#home" class="footer-link" data-en="Home" data-ar="الرئيسية">Home</a>
+                    <a href="#about" class="footer-link" data-en="About" data-ar="عنا">About</a>
+                    <a href="#services" class="footer-link" data-en="Services" data-ar="خدماتنا">Services</a>
+                    <a href="#portfolio" class="footer-link" data-en="Portfolio" data-ar="أعمالنا">Portfolio</a>
+                    <a href="#contact" class="footer-link" data-en="Contact" data-ar="اتصل بنا">Contact</a>
+                </div>
+                <div class="footer-bottom">
+                    <p data-en="© 2025 TechVision. All rights reserved." data-ar="© 2025 حبيبه نشات. جميع الحقوق محفوظة.">
+                        © 2025 Habiba Nashat. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
